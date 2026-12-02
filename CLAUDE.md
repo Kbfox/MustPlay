@@ -2,7 +2,7 @@
 
 > **2026-10-14 起本项目只做 Qloo Agentic Hackathon（Scout，截止 10-30 23:45 ET）**。RevenueCat / Shipaton 不再跟进（不给 Charlie 回信，Devpost 那条提交保留不动）。PayPal 赛事的 Gofer 在 `~/Documents/Claude/Projects/Gofer` 单独进行。MustPlay 1.0 于 10-12 上架、1.1.0（含 Scout）于 10-14 上架：https://apps.apple.com/app/id6816116027 。
 
-> **2026-12-02 关停中（用户决定：立即全部关闭）**。Qloo 比赛结果已公布（11-23），MustPlay Scout 未获奖（一二三名 Undertow / Backline / Roomful）。已完成：① App 在 ASC 全部 175 地区下架（Availability 0，已核对生效）；② 网页 demo `scout.html` 已从 mustplay-site 删除（privacy/terms 保留）。③ 内购：**Lifetime 已于 12-02 停售（Developer Removed from Sale）**；用户以账户持有人重新登录并接受了开发者协议与新版付费 App 协议（12-01 生效）。**Yearly / Monthly 订阅待用户决定**：ASC 确认框要求勾选承诺"在当前计费周期结束前为订阅者提供完整服务，否则联系 Apple 退款"，而 Worker 已删、搜索已不可用，助手未代为勾选；④ ~~删除 Worker~~ **已于 12-02 删除 mustplay-igdb**（`wrangler delete`，/health 与 /agent 均 404；里面存的 Qloo / DeepSeek / Twitch 密钥随之删除，代码仍在仓库 `worker/`，需要时可重新部署并重设 secrets）；⑤ RevenueCat 付费用户数待用户登录后查。删 Worker 后建议用户在 DeepSeek 控制台作废 LLM key。
+> **✅ 2026-12-02 已全部关停（用户决定）**。Qloo 比赛结果已公布（11-23），MustPlay Scout 未获奖（一二三名 Undertow / Backline / Roomful）。① App 在 ASC 全部 175 地区下架；② 三个内购全部 "Developer Removed from Sale"（Lifetime、Yearly、Monthly；订阅停售时用户确认无订阅者并授权勾选"计费周期内提供完整服务"承诺）；③ Worker mustplay-igdb 已删除（代码仍在 `worker/`，Qloo / DeepSeek / Twitch secrets 随之删除）；④ 网页 demo `scout.html` 已从 mustplay-site 删除，privacy/terms 保留。12-02 用户以账户持有人身份接受了新版开发者协议与付费 App 协议。遗留建议：用户在 DeepSeek 控制台作废 API key。若要恢复：ASC 重新勾选地区与内购可用性，`wrangler deploy` 并重设 secrets。
 
 iOS 游戏"人生必玩清单" App，参加 **RevenueCat Shipaton 2026**。主攻 **Gaming 影响力奖**（评委 Lewis Blogs Gaming，命题原文："Build a gaming bucket list where players can easily **save, organize, complete, rate, and share** the games they want to play"），顺带报 OneSignal、Design、#BuildInPublic。
 
