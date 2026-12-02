@@ -2,6 +2,8 @@
 
 > **2026-10-14 起本项目只做 Qloo Agentic Hackathon（Scout，截止 10-30 23:45 ET）**。RevenueCat / Shipaton 不再跟进（不给 Charlie 回信，Devpost 那条提交保留不动）。PayPal 赛事的 Gofer 在 `~/Documents/Claude/Projects/Gofer` 单独进行。MustPlay 1.0 于 10-12 上架、1.1.0（含 Scout）于 10-14 上架：https://apps.apple.com/app/id6816116027 。
 
+> **2026-12-02 关停中（用户决定：立即全部关闭）**。Qloo 比赛结果已公布（11-23），MustPlay Scout 未获奖（一二三名 Undertow / Backline / Roomful）。已完成：① App 在 ASC 全部 175 地区下架（Availability 0，已核对生效）；② 网页 demo `scout.html` 已从 mustplay-site 删除（privacy/terms 保留）。**卡住**：③ 三个内购停售——ASC 要求账户持有人先在 developer.apple.com 接受更新的开发者计划许可协议，订阅停售还提示仅账户持有人可操作；④ 删除 Worker——wrangler 授权过期，需用户在终端 `npx wrangler login`；⑤ RevenueCat 付费用户数待用户登录后查。删 Worker 后建议用户在 DeepSeek 控制台作废 LLM key。
+
 iOS 游戏"人生必玩清单" App，参加 **RevenueCat Shipaton 2026**。主攻 **Gaming 影响力奖**（评委 Lewis Blogs Gaming，命题原文："Build a gaming bucket list where players can easily **save, organize, complete, rate, and share** the games they want to play"），顺带报 OneSignal、Design、#BuildInPublic。
 
 ## 硬截止
